@@ -2,7 +2,7 @@
 
 Para realizarmos o design de nossa aplicação, optamos pelo uso do Figma, criando dois fluxos para usuários distintos. Assim apresentaremos, nesta página, tanto a jornada de um usuário normal, quanto a de um administrador.
 
-### Usuário
+# Usuário
 
 ## Landing Page
 
