@@ -1,4 +1,4 @@
-### Metodologia
+# Metodologia
 
 Para realizarmos o design de nossa aplicação, optamos pelo uso do Figma, criando dois fluxos para usuários distintos. Assim apresentaremos, nesta página, tanto a jornada de um usuário normal, quanto a de um administrador.
 
@@ -23,7 +23,7 @@ Para realizarmos o design de nossa aplicação, optamos pelo uso do Figma, crian
 ![image](https://github.com/user-attachments/assets/1c088945-3c97-4ae3-a8f4-d32919e43a04)
 
 
-### Administrador
+# Administrador
 
 ## Login Page
 
